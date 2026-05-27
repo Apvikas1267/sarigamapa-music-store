@@ -1,0 +1,65 @@
+/* Smooth Scroll Behavior */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Modern Scrollbars */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FDFBF7;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #E8D8C8;
+      border-radius: 5px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF7A45;
+    }
+
+    /* Nav Underline Hover Animation */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -4px;
+      left: 0;
+      background-color: #FF7A45;
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Float Notes */
+    .note-particle {
+      position: absolute;
+      pointer-events: none;
+      animation: rise 5s linear infinite;
+    }
+    @keyframes rise {
+      0% {
+        transform: translateY(110vh) translateX(0) scale(0.6) rotate(0deg);
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.8;
+      }
+      90% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translateY(-10vh) translateX(100px) scale(1.2) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Slider Track */
+    .review-track {
+      transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    }
