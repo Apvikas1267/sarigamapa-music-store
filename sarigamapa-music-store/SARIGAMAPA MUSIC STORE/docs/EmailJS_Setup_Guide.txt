@@ -1,0 +1,61 @@
+========================================================================
+                      SARIGAMAPA MUSIC STORE
+                  EMAILJS INTEGRATION MANUAL & SETUP GUIDE
+========================================================================
+
+To enable live email transmissions for order receipts and general client 
+contact inquiries, please configure your account with EmailJS. Follow 
+these simple steps:
+
+1. ACCOUNT SIGNUP & SERVICE CREATION:
+   ---------------------------------
+   - Sign up at https://www.emailjs.com/ and login to your dashboard.
+   - Click "Add New Service" and link your active Gmail, Outlook, or mail server.
+   - Take note of your "Service ID" (e.g. "service_gmail" or "service_abcde").
+
+2. GET INITIATION KEY:
+   ------------------
+   - In your dashboard side-bar, click "Account" -> "API keys".
+   - Copy your "Public Key" (formerly User ID, e.g. "user_A1B2C3d4e5f6g7h8i").
+
+3. CREATE PURCHASE TEMPLATE ("Order Receipt"):
+   -----------------------------------------
+   - Go to "Email Templates" -> "Create New Template".
+   - Set the subject line (e.g. "Invoice confirmation for your purchase!").
+   - Populate variables matching your application. Copy/paste these labels:
+     * to_email (Target Customer Box)
+     * customer_name
+     * invoice_number
+     * product_name
+     * quantity
+     * unit_price
+     * discount_reduction
+     * final_payable
+     * shipping_address
+   - Take note of the template ID (e.g., "template_purchase_id").
+
+4. CREATE INQUIRY TEMPLATE ("Contact Inquiry"):
+   ------------------------------------------
+   - Create a second template for contact submissions.
+   - Subject line (e.g. "New Showroom Care Inquiry: {{inquiry_subject}}").
+   - Copy/paste matching variable labels:
+     * from_name
+     * from_email
+     * phone_number
+     * favorite_genre
+     * inquiry_subject
+     * inquiry_content
+   - Take note of this template ID (e.g. "template_contact_id").
+
+5. SAVE CREDENTIALS DIRECTLY IN WEBSITE:
+   ------------------------------------
+   - Scroll to the bottom of the live store page, click the floating olive 
+     "EmailJS Configurator" companion button (envelope icon).
+   - Enter your Service ID, Public Key, and the corresponding Template IDs.
+   - Click "Save Verification Keys".
+   - The status indicator will turn green and read "LIVE ACTIVE MODE".
+   - You can run active diagnostic checks by entering a recipient mail address 
+     and clicking "Run Mail Test" to verify.
+
+Enjoy using your fully functional Editorial-Inspired Sarigamapa Music Store!
+========================================================================
